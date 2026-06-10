@@ -1,0 +1,34 @@
+@charset "utf-8";
+/*
+    ata2200.less
+*/
+:root {
+  --label-ipd: '제시된 부품 카탈로그';
+  --label-effect: "유효성";
+  --label-effect-all: "모두";
+  --label-intro: "INTRO";
+  --label-sb-list: "SB LIST";
+  --label-page: "페이지";
+  --label-dpl-tfoot: "- ITEM NOT ILLUSTRATED";
+  --label-january: "일월";
+  --label-february: "이월";
+  --label-march: "삼월";
+  --label-april: "사월";
+  --label-may: "오월";
+  --label-june: "유월";
+  --label-july: "칠월";
+  --label-august: "팔월";
+  --label-september: "구월";
+  --label-october: "시월";
+  --label-november: "십일월";
+  --label-december: "십이월";
+  --label-blankPageCenter: "의도적으로 비워 둠";
+  --label-figure: "도형";
+  --label-sheet: "시트";
+  --label-task: "타스크";
+  --label-subtask: "SUBTASK";
+  --label-warning: "경고";
+  --label-caution: "주의";
+  --label-note: "메모";
+  --label-ColonSymbol: ":";
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<!DOCTYPE rwi SYSTEM "rwi.dtd">
+<rwi lang="ru">
+	<jobCode></jobCode>
+	<title>Сборка и разборка универсального усилителя</title>
+	<summary></summary>
+	<workType></workType>
+	<role></role>
+	<expTime></expTime>
+	<workCell></workCell>
+	<preJob></preJob>
+	<postJob></postJob>
+	<workOrder></workOrder>
+	<revision></revision>
+	<preq>
+		<para></para>
+	</preq>
+	<bom></bom>
+	<job id="stepade90b7eee4a58f81565e4fbf5681614">
+		<title>Универсальный усилитель</title>
+		<task id="ref8737dd-152b-414b-b915-d0f543c90d8f">
+			<title>Пайка компонентов на печатную плату</title>
+			<para>Установить резисторы.</para>
+			<para>Установить керамические конденсаторы.</para>
+			<para>Установить микросхемы.</para>
+			<para>Установить выводные электролитические конденсаторы малой ёмкости.</para>
+			<para>Установить выводные электролитические конденсаторы средней ёмкости.</para>
+			<para>Установить выводные электролитические конденсаторы большой ёмкости.</para>
+			<para>Установить подстроечный резистор.</para>
+			<para>Установить разъемы.</para>
+		</task>
+		<task id="r0508c136-b720-491a-aa8a-11a1efd8c40d">
+			<title>Сборка корпуса</title>
+			<para>Поместить в корпус.</para>
+			<para>Закрыть крышку.</para>
+			<para>Вкрутить винты.</para>
+		</task>
+		<task id="rc59772db-5d38-49a2-a6fa-48b961a0bdfa">
+			<title>Разобрка корпуса</title>
+			<para>Выкрутить винты.</para>
+			<para>Снять крышку.</para>
+			<para>Достать из корпуса корпус.</para>
+		</task>
+	</job>
+</rwi>

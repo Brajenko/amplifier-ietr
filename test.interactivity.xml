@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--Created by VME v.14.0.1.0 (build 14.0.1.477 (64-bit))-->
+<SimulationInteractivity xmlns="http://services.parallelgraphics.com/vm/mmr/vm-interactivity-xml/all">
+<SimulationInformation>
+<ExporterVersionNumber>14.0.1.477 (64-bit)</ExporterVersionNumber>
+<ModificationDate>06/10/26</ModificationDate>
+<SpecID>RAPID_WORK_INSTRUCTIONS</SpecID>
+<SpecVersion>4.7</SpecVersion>
+<SpecLang>ru</SpecLang>
+<XMLFileName>test</XMLFileName>
+<FileName>test</FileName>
+<DocumentFile>test.xml</DocumentFile>
+<Options>
+<Value name="3DFramePosition" type="string">Right</Value>
+<Value name="3DFrameSize" type="string">60</Value>
+<Value name="StartAfterNavigate" type="boolean">No</Value>
+<Value name="ShowSmoothControl" type="boolean">Yes</Value>
+<Value name="ShowSpeedSelection" type="boolean">Yes</Value>
+<Value name="ShowMessagesBox" type="boolean">Yes</Value>
+<Value name="ShowFreezeCheckbox" type="boolean">Yes</Value>
+<Value name="ShowPMIBox" type="boolean">Yes</Value>
+<Value name="Enable3DPartSelection" type="boolean">Yes</Value>
+<Value name="EnablePMI" type="boolean">Yes</Value>
+<Value name="EnableWarnings" type="boolean">Yes</Value>
+<Value name="AutoNumbering" type="boolean">Yes</Value>
+<Value name="TableFontSize" type="string">Medium</Value>
+<Value name="UpRight" type="boolean">No</Value>
+<Value name="3DBackgroundColor" type="color">#FFFFFF</Value>
+<Value name="ToolbarColor" type="color">#000000</Value>
+<Value name="ToolbarBackgroundColor" type="color">#D6D3CF</Value>
+<Value name="TableColor" type="color">#000000</Value>
+<Value name="TableBackgroundColor" type="color">#FFFFFF</Value>
+<Value name="TableSelectedColor" type="color">#000000</Value>
+<Value name="TableSelectedBackgroundColor" type="color">#FFFFA0</Value>
+<Value name="TableHeaderColor" type="color">#000000</Value>
+<Value name="TableHeaderBackgroundColor" type="color">#FFFFFF</Value>
+<Value name="TableBorderColor" type="color">#000000</Value>
+<Value name="RemoveSpace" type="boolean">No</Value>
+<Value name="SimplifyFloats" type="boolean">No</Value>
+<Value name="CoordinateResolution" type="string">0</Value>
+<Value name="MessageBodyColor" type="color">#FFFFFF</Value>
+<Value name="MessageBodyBackgroundColor" type="color">#808080</Value>
+<Value name="MessageTextAreaColor" type="color">#000000</Value>
+<Value name="MessageTextAreaBackgroundColor" type="color">#FFFFFF</Value>
+<Value name="MessageTextAreaFontSize" type="string">Medium</Value>
+<Value name="PadsTextColor" type="color">#000000</Value>
+<Value name="PadsBackgroundColor" type="color">#F3F3F3</Value>
+<Value name="SubHeadersTextColor" type="color">#000000</Value>
+<Value name="SubHeadersBackgroundColor" type="color">#B0B0B0</Value>
+<Value name="BOMStyle" type="string">0</Value>
+<Value name="DocumentStyle" type="string">0</Value>
+<Value name="TooltipFormat" type="string">Наименование: %[_6A7337C8022746BA8C02F29B0FC2257F]
+Обозначение: %[_F0CF006A8AC54725A80D5DC19077CD1D]</Value>
+<Value name="VRMLProfile" type="string">1</Value>
+<Value name="PublicPath" type="string">
+</Value>
+<Value name="PDFPublish" type="boolean">No</Value>
+<Value name="TotalMemory" type="number">128</Value>
+<Value name="SingleHTMLBundle" type="boolean">No</Value>
+<Value name="KeepSurfaceEdges" type="boolean">No</Value>
+<Value name="UseViewerBundle" type="string">0</Value>
+<Value name="UseCompressedSVG" type="boolean">No</Value>
+<Value name="iOSViewpointTransitionMode" type="string">0</Value>
+</Options>
+</SimulationInformation>
+<Simulation id="stepade90b7eee4a58f81565e4fbf5681614">
+<Description>Универсальный усилитель</Description>
+<Step id="ref8737dd-152b-414b-b915-d0f543c90d8f">
+<Description>Пайка компонентов на печатную плату</Description>
+<Substep id="r100f2879-7e68-4b13-8da3-4baa849058af">
+<Description>Установить вид на плата</Description>
+</Substep>
+<Substep id="rd1919c5b-2ed6-424d-8035-b812efb42669">
+<Description>Установить резисторы</Description>
+</Substep>
+<Substep id="rae585e98-f4de-4459-888a-acdeb11e398c">
+<Description>Установить керамические конденсаторы</Description>
+</Substep>
+<Substep id="rf0336f8c-a7c0-4965-b0b5-a42de8885477">
+<Description>Установить микросхемы</Description>
+</Substep>
+<Substep id="re4303374-1005-4eeb-82c6-8bc9376c6e76">
+<Description>Установить выводные электролитические конденсаторы малой ёмкости</Description>
+</Substep>
+<Substep id="rd7f7dc0f-d926-4d81-86c6-c1f47f3a9bc4">
+<Description>Установить выводные электролитические конденсаторы средней ёмкости</Description>
+</Substep>
+<Substep id="rac831908-bc4a-4320-8624-763dffce45b5">
+<Description>Установить выводные электролитические конденсаторы большой ёмкости</Description>
+</Substep>
+<Substep id="re9ca5974-5566-4e27-a8c1-2f8cbfaa7972">
+<Description>Установить подстроечный резистор</Description>
+</Substep>
+<Substep id="r4d7c892d-1747-4e55-a3fc-224f3927406a">
+<Description>Установить разъемы</Description>
+</Substep>
+</Step>
+<Step id="r0508c136-b720-491a-aa8a-11a1efd8c40d">
+<Description>Сборка корпуса</Description>
+<Substep id="ra7aa8207-1dad-4f48-b6da-dc2747fa11a4">
+<Description>Установить вид на все</Description>
+</Substep>
+<Substep id="r9655a3e0-bca2-42f5-8c28-3c37d67edf19">
+<Description>Установить корпус</Description>
+</Substep>
+<Substep id="rad7dda8b-5b03-42ac-81d8-e8e6bab8dadd">
+<Description>Установить крышка</Description>
+</Substep>
+<Substep id="r76234764-4c2c-4f14-9138-c308326c693b">
+<Description>Установить винты</Description>
+</Substep>
+</Step>
+<Step id="rc59772db-5d38-49a2-a6fa-48b961a0bdfa">
+<Description>Разобрка корпуса</Description>
+<Substep id="r680f494e-28e3-4a9f-9e73-f9b597eae906">
+<Description>Установить вид на все</Description>
+</Substep>
+<Substep id="rf11821b2-b9c0-43df-8e2f-b9e369f20e2d">
+<Description>Снять винты</Description>
+</Substep>
+<Substep id="r29e4439b-8496-46c5-88d9-e8a8fbec35ab">
+<Description>Снять крышка</Description>
+</Substep>
+<Substep id="r2f98e01e-893f-4f36-b9f9-e0f833b9848f">
+<Description>Снять корпус</Description>
+</Substep>
+<Substep id="rf02402d6-7514-482a-ac04-583ebca99e0b">
+<Description>Установить вид на плата</Description>
+</Substep>
+</Step>
+</Simulation>
+<Procedure id="stepade90b7eee4a58f81565e4fbf5681614">
+<Item id="ref8737dd-152b-414b-b915-d0f543c90d8f">
+<Action id="r100f2879-7e68-4b13-8da3-4baa849058af">
+</Action>
+<Action id="rd1919c5b-2ed6-424d-8035-b812efb42669">
+</Action>
+<Action id="rae585e98-f4de-4459-888a-acdeb11e398c">
+</Action>
+<Action id="rf0336f8c-a7c0-4965-b0b5-a42de8885477">
+</Action>
+<Action id="re4303374-1005-4eeb-82c6-8bc9376c6e76">
+</Action>
+<Action id="rd7f7dc0f-d926-4d81-86c6-c1f47f3a9bc4">
+</Action>
+<Action id="rac831908-bc4a-4320-8624-763dffce45b5">
+</Action>
+<Action id="re9ca5974-5566-4e27-a8c1-2f8cbfaa7972">
+</Action>
+<Action id="r4d7c892d-1747-4e55-a3fc-224f3927406a">
+</Action>
+<Description>Пайка компонентов на печатную плату</Description>
+</Item>
+<Item id="r0508c136-b720-491a-aa8a-11a1efd8c40d">
+<Action id="ra7aa8207-1dad-4f48-b6da-dc2747fa11a4">
+</Action>
+<Action id="r9655a3e0-bca2-42f5-8c28-3c37d67edf19">
+</Action>
+<Action id="rad7dda8b-5b03-42ac-81d8-e8e6bab8dadd">
+</Action>
+<Action id="r76234764-4c2c-4f14-9138-c308326c693b">
+</Action>
+<Description>Сборка корпуса</Description>
+</Item>
+<Item id="rc59772db-5d38-49a2-a6fa-48b961a0bdfa">
+<Action id="r680f494e-28e3-4a9f-9e73-f9b597eae906">
+</Action>
+<Action id="rf11821b2-b9c0-43df-8e2f-b9e369f20e2d">
+</Action>
+<Action id="r29e4439b-8496-46c5-88d9-e8a8fbec35ab">
+</Action>
+<Action id="r2f98e01e-893f-4f36-b9f9-e0f833b9848f">
+</Action>
+<Action id="rf02402d6-7514-482a-ac04-583ebca99e0b">
+</Action>
+<Description>Разобрка корпуса</Description>
+</Item>
+</Procedure>
+<DocItems>
+</DocItems>
+<Resources>
+</Resources>
+<DocumentTemplate><![CDATA[]]></DocumentTemplate>
+</SimulationInteractivity>
